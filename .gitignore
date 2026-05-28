@@ -1,0 +1,41 @@
+# Android
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Keystore files (never commit these)
+*.jks
+*.keystore
+
+# Google Services (contains sensitive keys — add manually to each dev machine)
+google-services.json
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Node / Cloud Functions
+functions/node_modules/
+functions/lib/
+functions/.env
+functions/.env.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
